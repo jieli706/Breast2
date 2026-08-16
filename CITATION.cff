@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or its derived summaries, cite this software repository."
+title: "crDRP-Bench"
+type: software
+authors:
+  - family-names: Cheng
+    given-names: Xiaorong
+  - family-names: Yang
+    given-names: Jingqi
+  - family-names: Li
+    given-names: Haoxuan
+  - family-names: Sun
+    given-names: Yuetong
+  - family-names: Li
+    given-names: Jie
+repository-code: "https://github.com/jieli706/breast"
+version: "1.0.0"
+keywords:
+  - drug-response prediction
+  - tumor microenvironment
+  - tumor deconvolution
+  - breast cancer
+  - pharmacogenomics

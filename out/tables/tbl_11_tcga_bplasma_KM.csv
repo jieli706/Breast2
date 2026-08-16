@@ -1,0 +1,6 @@
+analysis,logrank_p,n,group,events,surv_5yr,comparison
+TCGA_Bplasma_KM_tertile,0.024202321429582636,1108.0,,,,
+TCGA_Bplasma_KM_tertile,,369.0,low,62.0,0.820602172096684,
+TCGA_Bplasma_KM_tertile,,369.0,mid,54.0,0.782014947828779,
+TCGA_Bplasma_KM_tertile,,370.0,high,37.0,0.8549241811228026,
+TCGA_Bplasma_KM_tertile,0.007152861522384392,,,,,high_vs_low

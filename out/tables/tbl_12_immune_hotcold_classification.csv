@@ -1,0 +1,3 @@
+cohort,task,n,n_hot,n_cold,compartment_AUC,best_single_compartment,best_single_AUC
+tcga,immune-hot(Basal/Her2) vs cold(LumA),872,287,585,0.7901426486792341,malignant_epithelial,0.7307841210280236
+metabric,immune-hot(Basal/Her2) vs cold(LumA),1133,433,700,0.7664104256021115,myeloid,0.7279874628835368

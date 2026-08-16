@@ -1,0 +1,6 @@
+﻿"relative_path","bytes","rows","sha256"
+"out/tables/tbl_11_metabric_bplasma_stratified.csv","1342","10","43b6bc70c4debf865c1c43220c542e13b8bf6bf6ec587c6d7b88d46bbee63059"
+"out/tables/tbl_11_tcga_bplasma_by_subtype.csv","635","5","dd5871a8d37c98ea42d5b32dcd83b69832fbbd8f185dd0fc0e94886a411c6957"
+"out/tables/tbl_11_tcga_bplasma_KM.csv","350","5","3b04df0b2f527554e794c6736a0d699ff000f8546ada6b0353688d8d7bdcf766"
+"out/tables/tbl_12_compartment_by_subtype.csv","1752","12","46f11941e0113f8114d3da57fe238a26698372ea40e8db2801058fcec425615a"
+"out/tables/tbl_12_immune_hotcold_classification.csv","301","2","12f96202f3bb2a52838544fc1fb0cba2cdfbe034684f5418765f8f5138574eb0"
